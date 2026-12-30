@@ -30,5 +30,5 @@ bin/
 
 ### Build & Local ###
 *.class
-.idea/workspace.xml
+.idea/
 balance-chess_stl-files-model_files/
